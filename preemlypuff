@@ -923,8 +923,8 @@
         // - นำชื่อ Cloud Name และ Upload Preset มาใส่ด้านล่างนี้ (มาแก้ทีหลังได้)
         // =========================================================================
         const CLOUDINARY_CONFIG = {
-            cloudName: "dearypuff",
-            uploadPreset: "dearypuff"
+            cloudName: "preemlypuff",
+            uploadPreset: "preemlypuff"
         };
 
         // =========================================================================
